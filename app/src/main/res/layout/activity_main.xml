@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/gradient_background"
+        android:padding="24dp"
+        tools:context=".MainActivity">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚡ Charging Overlay ⚡"
+                android:textSize="28sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginBottom="40dp"
+                android:gravity="center" />
+
+            <!-- Card chính -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:padding="32dp"
+                android:gravity="center">
+
+                <!-- Trạng thái service -->
+                <TextView
+                    android:id="@+id/status_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dịch vụ chưa khởi động ❌"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="32dp"
+                    android:gravity="center" />
+
+                <!-- Hướng dẫn -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1. Cấp quyền hiển thị trên các app khác\n2. Khởi động dịch vụ\n3. Cắm sạc để xem hiệu ứng!"
+                    android:textSize="16sp"
+                    android:textColor="#E0E0E0"
+                    android:layout_marginBottom="32dp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="4dp" />
+
+                <!-- Nút cấp quyền -->
+                <Button
+                    android:id="@+id/permission_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Cấp quyền hiển thị"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/button_background"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Nút khởi động dịch vụ -->
+                <Button
+                    android:id="@+id/start_service_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Khởi động dịch vụ"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/button_success_background"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Nút dừng dịch vụ -->
+                <Button
+                    android:id="@+id/stop_service_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Dừng dịch vụ"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/button_danger_background"
+                    android:textColor="#FFFFFF" />
+
+            </LinearLayout>
+
+            <!-- Lưu ý -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡 Tip: Ứng dụng sẽ hoạt động ngay cả khi thoát app"
+                android:textSize="14sp"
+                android:textColor="#CCCCCC"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:background="@drawable/tip_background"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
